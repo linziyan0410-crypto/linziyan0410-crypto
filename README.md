@@ -1,6 +1,6 @@
 # Ziyan Lin 子焱
 
-I’m an artist and designer based in Providence, RI. I work across brand identities, installations, and digital interfaces. Here I share small interactions you can try, take apart, and use in your own work.
+I’m an artist and designer based in Providence, RI. I work across brand identities, installations, and digital interfaces. 
 
 [**Portfolio ↗**](https://linziyan.net/) &nbsp; · &nbsp; [X ↗](https://x.com/linziyan0410)
 
